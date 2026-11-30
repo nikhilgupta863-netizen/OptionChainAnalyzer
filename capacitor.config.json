@@ -1,0 +1,8 @@
+{
+  "appId": "com.optionchain.analyzer",
+  "appName": "Option Chain Analyzer",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0a0e1a", "allowMixedContent": false },
+  "plugins": { "CapacitorHttp": { "enabled": false } }
+}
